@@ -216,6 +216,31 @@ Courses | Duration | Effort | Prerequisites
 :-- | :--: | :--: | :--:
 [Multivariable Calculus](https://ocw.mit.edu/courses/mathematics/18-02sc-multivariable-calculus-fall-2010/) | 12 weeks | 6 hours/week | Calculus 1C 
 
+### Discrete Mathematics
+Discrete mathematics is the mathematics of objects and ideas. It includes topics such as combinatorics, graph theory, and logic. The topics discussed here also form the basis of the field of computer science. For mathematics majors, a discrete math course is usually also a first introduction to formal proofs. 
+
+**Topics covered:**
+`Counting`
+`Grouping`
+`Classifying`
+`Logic and Reasoning`
+
+Courses | Duration | Effort | Prerequisites
+:-- | :--: | :--: | :--:
+[Mathematics for Computer Science](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-042j-mathematics-for-computer-science-fall-2010/) | 14 weeks | 6-8 hours/week | Calculus 1C
+
+### Introduction to Differential Equations
+Differential equations describe the science of change: the route by which natural and man-made systems move from one state to another. Epidemics, population growth, and weather patterns are all modeled using differential equations. It provides us a mathematical language to describe physical, chemical, and biological systems and their evolution.
+
+**Topics covered:**
+`First-order ODEs`
+`Second-order ODEs`
+`Higher-order ODEs`
+`Laplace Transforms`
+
+Courses | Duration | Effort | Prerequisites
+:-- | :--: | :--: | :--:
+[Differential Equations](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/) | 14 weeks | 12 hours/week | Calculus 1C
 
 ### Linear Algebra
 
@@ -295,6 +320,17 @@ Courses | Duration | Effort | Prerequisites
 :-- | :--: | :--: | :--:
 [Probability](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/) | 14 weeks | 12-16 hours/week | Multivariable Calculus, Math for Computer Science, Linear Algebra
 [Statistics for Applications](https://ocw.mit.edu/courses/mathematics/18-650-statistics-for-applications-fall-2016/) | 14 weeks | 12-16 hours/week | Probability
+
+**Topics covered:**
+`Random variables`
+`Expectation and Variance`
+`Probability Distributions`
+
+Courses | Duration | Effort | Prerequisites
+:-- | :--: | :--: | :--:
+[Probability](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/) | 14 weeks | 12-16 hours/week | Multivariable Calculus, Math for Computer Science, Linear Algebra
+[Statistics for Applications](https://ocw.mit.edu/courses/mathematics/18-650-statistics-for-applications-fall-2016/) | 14 weeks | 12-16 hours/week | Probability
+
 
 ### Introduction to Analysis
 
@@ -576,6 +612,21 @@ Courses | Duration | Effort | Prerequisites | Discussion
 [Machine Learning](https://www.coursera.org/specializations/machine-learning-introduction)| 11 weeks | 9 hours/week | Basic coding | [chat](https://discord.gg/NcXHDjy)
 [Computer Graphics](https://www.edx.org/course/computer-graphics-2) ([alternative](https://cseweb.ucsd.edu/~viscomp/classes/cse167/wi22/schedule.html))| 6 weeks | 12 hours/week | C++ or Java, linear algebra | [chat](https://discord.gg/68WqMNV)
 [Software Engineering: Introduction](https://www.edx.org/learn/software-engineering/university-of-british-columbia-software-engineering-introduction) | 6 weeks | 8-10 hours/week | Core Programming, and a [sizable project](FAQ.md#why-require-experience-with-a-sizable-project-before-the-Software-Engineering-courses) | [chat](https://discord.gg/5Qtcwtz)
+
+## Advanced Topics
+
+Upon finishing **all the core mathematics courses**, students can choose to take elective courses in advanced topics of their choice. It is not necessary to take *every* course within a subcategory, but it is recommended to take courses relevant to the intended field of study.
+
+To complete your study of Advanced Topics, meet both the Breadth and Depth requirements.
+
+- **Breadth Requirement:** For each of the 6 Advanced Topics below, select one course to take as an elective.
+- **Depth Requirement:** Select one Advanced Topic below and take 3 additional courses from that topic.
+
+### Mathematical Logic
+Courses | Duration | Effort | Prerequisites
+:-- | :--: | :--: | :--:
+[Introduction to Formal Logic](https://forallx.openlogicproject.org/) | 15 weeks | 9 hours/week | -
+
 
 ### Advanced programming
 
