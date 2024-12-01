@@ -55,6 +55,30 @@ Some courses can be taken in parallel, while others must be taken sequentially. 
 
 <img src="https://github.com/user-attachments/assets/650a5abb-b6dc-490b-a943-37f004d2f3b1" width="400" alt="Topic Progression Graph" />
 
+# Curriculum
+
+The curriculum is separated into two parts:
+
+- [Introduction to Data Science](###Introduction-to-Data-Science)
+- [Introduction to Computer Science](###Introduction-to-Computer-Science)
+- [Introduction to Mathematical Thinking](###Introduction-to-Mathematical-Thinking)
+- [Data Structures and Algorithms](###Data-Structures-and-Algorithms)
+- [Databases](###Databases)
+- [Single Variable Calculus](###Single-Variable-Calculus)
+- [Discrete Mathematics](###Single-Variable-Calculus)
+- [Introduction to Differential Equations](###Introduction-to-Differential-Equations)
+- [Linear Algebra](###Linear-Algebra)
+- [Multivariable Calculus](###Multivariable-Calculus)
+- [Statistics & Probability](###Statistics-&-Probability)
+- [Introduction to Analysis](#introduction-to-analysis)
+- [Introduction to Abstract Algebra](#introduction-to-abstract-algebra)
+- [Advanced Topics](#advanced-topics)
+- [Differential Equations](#differential-equations)
+- [Mathematical Logic](#mathematical-logic)
+- [Geometry and Topology](#geometry-and-topology)
+- [Probability and Statistics](#probability-and-statistics)
+- [Mathematical Analysis](#mathematical-analysis)
+- [Abstract Algebra](#abstract-algebra)
 ## Curriculum
 
 ### Introduction to Data Science
